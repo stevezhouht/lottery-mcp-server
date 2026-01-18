@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "lottery": {
+      "command": "python",
+      "args": ["D:/Kiro/project/caipiao/lottery_mcp_server.py"],
+      "env": {},
+      "disabled": false,
+      "autoApprove": ["update_lottery", "query_lottery", "check_prize", "get_latest_results"]
+    }
+  }
+}
